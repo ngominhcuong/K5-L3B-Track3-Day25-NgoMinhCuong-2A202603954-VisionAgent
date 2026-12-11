@@ -1,34 +1,19 @@
 # TEAM — Lab 25 Vision Agent
 
-- **Tên nhóm:** TODO (khớp `group_name` trong `submission/group_info.json`)
-- **Level/lớp:** TODO (ghi đúng mã level/lớp do coach công bố, áp dụng cả L3 và L4)
-- **Link repo nhóm:** TODO
-
-> Thông tin thành viên ở đây phải khớp `submission/group_info.json` và mục 0 của `submission/report.md` (họ tên, MSSV, vai trò).
-> Repo là public: chỉ ghi họ tên và MSSV, **không** ghi số điện thoại, email, địa chỉ.
+- **Tên nhóm:** NgoMinhCuong
+- **Level/lớp:** L3B
+- **Repo:** https://github.com/ngominhcuong/K5-L3B-Track3-Day25-NgoMinhCuong-2A202603954-VisionAgent
 
 # Thành viên
 
-| STT | Họ và tên | MSSV | Vai trò | Đóng góp chính |
-|---|---|---|---|---|
-| 1 | TODO | TODO | Infra & Sweep Lead | TODO |
-| 2 | TODO | TODO | Data & Probe Lead | TODO |
-| 3 | TODO | TODO | Core Pipeline Lead | TODO |
-| 4 | TODO | TODO | Stress Test & QA Lead | TODO |
-
-Nhóm 3 người: xoá dòng 4 ở đây, trong `submission/group_info.json` và trong mục 0 của `submission/report.md`. Chia phần Stress Test & QA cho 3 người và ghi rõ trong cột đóng góp.
-
-Data & Probe Lead viết `src/lab25/geometry.py` (kể cả `wilson_ci`) và Bước 3. Core Pipeline Lead viết `enforce_consistency`, chạy main/overlay, và soạn mục 7 (ca chữ viết tay) của report. Stress Test & QA Lead viết `DEFENDED_SYSTEM_PROMPT` và các mục còn lại của report.
+| Họ và tên | MSSV | Vai trò |
+|---|---|---|
+| Ngô Minh Cương | 2A202603954 | Thực hiện cá nhân |
 
 # Cá nhân
 
-INDIVIDUAL — mỗi thành viên tự khai đóng góp và điều đã học.
+## NgoMinhCuong-2A202603954
 
-Mỗi thành viên sao chép mục mẫu bên dưới, đổi tiêu đề thành họ tên không dấu và MSSV của mình, rồi **tự** điền.
-
-## HoVaTen-MSSV
-
-- Vai trò:
-- Phần đã làm (file / commit):
-- Điều đã hiểu được:
-- Khó khăn và cách xử lý:
+- **Phạm vi:** Hạ tầng Colab, ảnh và nhãn BYOD, probe, sweep, pipeline quyết định, overlay, kiểm thử và báo cáo.
+- **Phần triển khai:** Hình học box, converter, kiểm tra tính nhất quán, prompt phòng thủ và overlay.
+- **Kết quả thí nghiệm:** Qwen trên Colab cho 3/3 quyết định main đúng và 2/3 ca đạt đồng thời quyết định đúng và IoU ≥ 0,5. Chi tiết và giới hạn được ghi trong [báo cáo](submission/report.md).
